@@ -167,6 +167,14 @@ const teams = [
     {id:"1nm8",name:"1Nm8",image:"1nm8.png",color:"#BDC3C4"},
     {id:"gokuluck",name:"獄Luck",image:"gokuluck.png",color:"#F75A18"},
     {id:"buraikan",name:"武雷管",image:"buraikan.png",color:"#A38F3C"},
+
+   // 新新人
+    {id:"season",name:"Season",image:"",color:"#FFFFFF"},
+
+   // 團體曲
+    {id:"season",name:"Season",image:"",color:"#FFFFFF"},
+    {id:"shuffle",name:"Shuffle",image:"",color:"#CCCCCC"},
+    {id:"group",name:"Group",image:"",color:"#A38F3C"},
 ];
 
 let selected=[];
@@ -257,7 +265,6 @@ function startGame(){
  const params=new URLSearchParams();
 
  params.set("teams",selected.join(","));
- params.set("mode", "random");
  params.set("count",document.getElementById("count").value);
 
  location.href="game.html?"+params.toString();
